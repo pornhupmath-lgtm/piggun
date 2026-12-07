@@ -1,0 +1,13 @@
+{
+  "item.pigrailgun.pig_railgun": "ปืนหมูยิงลำแสงจากอวกาศ",
+  "skill.pigrailgun.0": "เข็มทะลุโลก",
+  "skill.pigrailgun.1": "เสาพิพากษา",
+  "skill.pigrailgun.2": "หลุมอุกกาบาตยักษ์",
+  "skill.pigrailgun.3": "ชามนรก",
+  "skill.pigrailgun.4": "กากบาทลงทัณฑ์",
+  "skill.pigrailgun.5": "จัตุรัสพิพากษา",
+  "skill.pigrailgun.6": "คลื่นวงแหวนมรณะ",
+  "skill.pigrailgun.7": "กรวยหายนะ",
+  "msg.pigrailgun.selected": "สกิล %1$s/8: %2$s (กว้าง %3$s ลึก %4$s)",
+  "msg.pigrailgun.no_target": "ไม่พบเป้าหมายในระยะ (เล็งไปที่พื้น)"
+}

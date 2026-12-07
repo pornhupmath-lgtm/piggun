@@ -1,0 +1,13 @@
+{
+  "item.pigrailgun.pig_railgun": "Pig Orbital Railgun",
+  "skill.pigrailgun.0": "Needle of Doom",
+  "skill.pigrailgun.1": "Pillar of Judgement",
+  "skill.pigrailgun.2": "Giant Crater",
+  "skill.pigrailgun.3": "Hell Bowl",
+  "skill.pigrailgun.4": "Cross of Punishment",
+  "skill.pigrailgun.5": "Square Verdict",
+  "skill.pigrailgun.6": "Death Ring Wave",
+  "skill.pigrailgun.7": "Cone of Calamity",
+  "msg.pigrailgun.selected": "Skill %1$s/8: %2$s (width %3$s, depth %4$s)",
+  "msg.pigrailgun.no_target": "No target in range (aim at the ground)"
+}
